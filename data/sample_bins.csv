@@ -1,0 +1,10 @@
+bin_id,latitude,longitude,fill_percent,capacity_kg,address,waste_type,notes,active
+BLR-01,12.98522,77.60571,94,145,Ulsoor Lake West,Mixed,Simulated fill,true
+BLR-02,12.96125,77.58457,83,120,Lalbagh North,Mixed,Simulated fill,true
+BLR-03,12.97915,77.59021,79,110,Cubbon Park North,Recyclables,Simulated fill,true
+BLR-04,12.96271,77.61115,97,135,Richmond Road East,Mixed,Simulated fill,true
+BLR-05,12.96662,77.58296,52,160,Kalasipalya Market,Organic,Simulated fill,true
+BLR-06,12.97590,77.59920,89,140,Lavelle Road,Mixed,Simulated fill,true
+BLR-07,12.95771,77.59291,40,100,Wilson Garden North,Recyclables,Simulated fill,true
+BLR-08,12.98026,77.60865,91,100,Ulsoor South,Mixed,Simulated fill,true
+BLR-09,12.96486,77.59647,73,130,Richmond Circle,Organic,Simulated fill,true

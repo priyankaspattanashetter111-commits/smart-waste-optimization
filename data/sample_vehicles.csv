@@ -1,0 +1,4 @@
+vehicle_id,capacity_kg,active
+Truck 01,380,true
+Truck 02,350,true
+Truck 03,320,true
